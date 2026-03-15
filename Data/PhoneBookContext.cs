@@ -23,7 +23,7 @@ namespace PhoneBook.Data
             modelBuilder.Entity<Contact>().HasData(
                 new Contact {Id = 1, Name = "Alice Santos", Email = "alice@example.com", PhoneNumber = "+63 912 345 6789"},
                 new Contact {Id = 2, Name = "Ben Cruz", Email = "ben@example.com", PhoneNumber = "+63 912 345 6789"},
-                new Contact {Id = 3, Name = "Alice Cruz", Email = "alice@example.com", PhoneNumber = "+63 912 345 6789"}
+                new Contact {Id = 4, Name = "Alice Cruz", Email = "alice@example.com", PhoneNumber = "+63 912 345 6789"}
             );
         }
     }

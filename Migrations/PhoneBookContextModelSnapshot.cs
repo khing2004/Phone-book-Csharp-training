@@ -55,7 +55,7 @@ namespace PhoneBook.Migrations
                         },
                         new
                         {
-                            Id = 3,
+                            Id = 4,
                             Email = "alice@example.com",
                             Name = "Alice Cruz",
                             PhoneNumber = "+63 912 345 6789"
