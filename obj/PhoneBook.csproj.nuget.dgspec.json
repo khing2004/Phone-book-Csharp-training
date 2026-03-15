@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Ferdy\\Downloads\\CARITERO\\CSHARP\\PhoneBook\\PhoneBook.csproj": {}
+    "C:\\Users\\Ferdy\\Downloads\\CARITERO\\CSHARP\\Phonebook\\PhoneBook.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Ferdy\\Downloads\\CARITERO\\CSHARP\\PhoneBook\\PhoneBook.csproj": {
+    "C:\\Users\\Ferdy\\Downloads\\CARITERO\\CSHARP\\Phonebook\\PhoneBook.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Ferdy\\Downloads\\CARITERO\\CSHARP\\PhoneBook\\PhoneBook.csproj",
+        "projectUniqueName": "C:\\Users\\Ferdy\\Downloads\\CARITERO\\CSHARP\\Phonebook\\PhoneBook.csproj",
         "projectName": "PhoneBook",
-        "projectPath": "C:\\Users\\Ferdy\\Downloads\\CARITERO\\CSHARP\\PhoneBook\\PhoneBook.csproj",
+        "projectPath": "C:\\Users\\Ferdy\\Downloads\\CARITERO\\CSHARP\\Phonebook\\PhoneBook.csproj",
         "packagesPath": "C:\\Users\\Ferdy\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Ferdy\\Downloads\\CARITERO\\CSHARP\\PhoneBook\\obj\\",
+        "outputPath": "C:\\Users\\Ferdy\\Downloads\\CARITERO\\CSHARP\\Phonebook\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -44,8 +44,7 @@
           "enableAudit": "true",
           "auditLevel": "low",
           "auditMode": "direct"
-        },
-        "SdkAnalysisLevel": "10.0.100"
+        }
       },
       "frameworks": {
         "net8.0": {
@@ -82,7 +81,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.103/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.418/PortableRuntimeIdentifierGraph.json"
         }
       }
     }
