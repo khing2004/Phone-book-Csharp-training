@@ -154,3 +154,4 @@ C:\Users\Ferdy\Downloads\CARITERO\CSHARP\Phonebook\obj\Debug\net8.0\refint\Phone
 C:\Users\Ferdy\Downloads\CARITERO\CSHARP\Phonebook\obj\Debug\net8.0\PhoneBook.pdb
 C:\Users\Ferdy\Downloads\CARITERO\CSHARP\Phonebook\obj\Debug\net8.0\PhoneBook.genruntimeconfig.cache
 C:\Users\Ferdy\Downloads\CARITERO\CSHARP\Phonebook\obj\Debug\net8.0\ref\PhoneBook.dll
+C:\Users\Ferdy\Downloads\CARITERO\CSHARP\Phonebook\obj\Debug\net8.0\PhoneBook.sourcelink.json
